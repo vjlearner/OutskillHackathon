@@ -1,0 +1,16 @@
+integrations:
+  slack:
+    enabled: false
+    test_mode: true
+    mode: "webhook"
+    webhook_url: ""
+    bot_token: ""
+    default_channel: "#incidents"
+  jira:
+    enabled: false
+    test_mode: true
+    base_url: ""
+    email: ""
+    api_token: ""
+    project_key: "OPS"
+    issue_type: "Task"

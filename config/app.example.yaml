@@ -1,0 +1,21 @@
+app:
+  env: "dev"
+  host: "0.0.0.0"
+  port: 8000
+  log_level: "INFO"
+
+analysis:
+  jira_confidence_threshold: 0.75
+  critical_severity_levels: ["critical", "high"]
+  enable_deduplication: true
+  enable_grouping: true
+  max_upload_size_mb: 10
+
+storage:
+  database_url: "sqlite:///./incident_ops.db"
+  artifact_dir: "./data/artifacts"
+
+security:
+  enabled: false
+  api_key: ""
+  header_name: "X-API-Key"

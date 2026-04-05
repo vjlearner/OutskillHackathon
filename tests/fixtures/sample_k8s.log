@@ -1,0 +1,5 @@
+2026-04-04T10:00:00Z level=ERROR service=payment-service env=prod host=node-1 container=payment-api trace_id=t-100 correlation_id=c-100 db timeout while processing transaction
+2026-04-04T10:00:01Z level=ERROR service=payment-service env=prod host=node-1 container=payment-api trace_id=t-101 correlation_id=c-101 connection pool exhausted for postgres
+2026-04-04T10:00:03Z level=WARN service=auth-service env=prod host=node-2 container=auth-api trace_id=t-200 correlation_id=c-200 invalid token for user session
+2026-04-04T10:00:05Z level=ERROR service=edge-gateway env=prod host=node-3 container=edge proxy upstream unavailable returned 503
+2026-04-04T10:00:07Z level=ERROR service=worker-service env=prod host=node-4 container=worker OOMKilled after memory spike

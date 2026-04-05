@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../Gitprojects/Langchain_Make"
+		},
+		{
+			"path": "../../AI Projects/LangGraph_Study"
+		},
+		{
+			"path": "../AIEngAcc_Study"
+		},
+		{
+			"path": "../Outskill_RefProjects"
+		},
+		{
+			"path": "../Agentic_RAG"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}

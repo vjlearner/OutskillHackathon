@@ -1,0 +1,2 @@
+class IntegrationConfigError(Exception):
+    pass

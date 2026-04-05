@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+incident_ops.db
+config/*.yaml
+!config/*.example.yaml
+data/
+output/
+.pytest_cache/
